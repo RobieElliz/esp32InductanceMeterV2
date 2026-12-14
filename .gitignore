@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
