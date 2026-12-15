@@ -1,0 +1,14 @@
+### Footprint positions - created on 2025-09-28T23:15:19+0800 ###
+### Printed by KiCad version 9.0.4
+## Unit = mm, Angle = deg.
+## Side : bottom
+# Ref     Val       Package                                             PosX       PosY       Rot  Side
+D6        LED       LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder   186.5500   -61.8250   90.0000  bottom
+J1        S_Term    CONN-TH_2P-P2.54_MX128-2.54-GN01-02P-CU-Y-A     187.1500  -115.1800  -90.0000  bottom
+J2        Touch     Touch_Pad_ESP                                   131.7000  -105.6000  180.0000  bottom
+J3        Touch     Touch_Pad_ESP                                   121.2000  -122.1000  180.0000  bottom
+J4        Touch     Touch_Pad_ESP                                   110.7000  -105.6000  180.0000  bottom
+L3        SMD_L     IND-SMD_L7.1-W6.6                               149.4500  -121.2500  -90.0000  bottom
+SW3       ON-OFF    SW-SMD_L3.9-W3.0-P4.45                          104.2000   -79.6000   90.0000  bottom
+U8        ~         2.4_OLED_I2C                                    143.8000   -66.5000  180.0000  bottom
+## End
