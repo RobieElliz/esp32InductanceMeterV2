@@ -4,3 +4,9 @@
 *.bak
 .DS_Store
 Thumbs.db
+
+# KiCad autosave backups and local state
+*-backups/
+fp-info-cache
+*.kicad_prl
+*.lck
