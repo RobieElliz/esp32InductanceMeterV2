@@ -105,6 +105,8 @@ pio device monitor -b 115200
 │   ├── legacy/                       # Original V1.0 .ino sketch
 │   └── platformio.ini
 ├── Inductance Meter V2-0 - KiCAD/    # KiCad 8 schematic, PCB, 3D models, Gerbers
+│   └── Pos files/                    # SMT pick-and-place (top/bottom .pos)
+├── New Case/                         # 3D-printed enclosure (STL + A1 Mini 3MF)
 ├── docs/
 │   ├── Inductance_Meter_V2_Manual_Datasheet_ECE_Edition.pdf
 │   ├── Simplified_BOM.csv
